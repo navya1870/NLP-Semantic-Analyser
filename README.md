@@ -33,20 +33,12 @@ The trained model and vectorizer are stored as serialized files and loaded into 
 ## Run Locally
 
 Run these commands in your terminal:
-1.
+
+
 ```bash
 git clone https://github.com/navya1870/NLP-Semantic-Analyser.git
-```
-2.
-```bash
 cd NLP
-```
-3.
-```bash
 python -m pip install -r requirements.txt
-```
-4.
-```bash
 python -m streamlit run nlpmodel.py
 ```
 
