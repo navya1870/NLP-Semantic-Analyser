@@ -5,7 +5,7 @@ This project is an NLP-based Emotion Detection application that predicts the emo
 
 It uses Machine Learning techniques to classify text into different emotion categories.
 
-🚀 **[Live Demo: EmotionSense AI](https://emotionsense-ai-fjnb.onrender.com)**
+🚀 **[Live Demo: EmotionSense AI](https://emotionsense-nlp.onrender.com)**
 
 ## Technologies Used
 - Python
@@ -30,14 +30,25 @@ The trained model and vectorizer are stored as serialized files and loaded into 
 
 ## Run Locally
 
-1. Clone this repository.
-2. Install the required dependencies:
+## Run Locally
 
-   `pip install -r requirements.txt`
-
-3. Run the application:
-
-   `streamlit run app.py`
+Run these commands in your terminal:
+1.
+```bash
+git clone https://github.com/navya1870/NLP-Semantic-Analyser.git
+```
+2.
+```bash
+cd NLP
+```
+3.
+```bash
+python -m pip install -r requirements.txt
+```
+4.
+```bash
+python -m streamlit run nlpmodel.py
+```
 
 ## Author
 Navya Jain
