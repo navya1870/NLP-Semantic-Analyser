@@ -37,7 +37,7 @@ Run these commands in your terminal:
 
 ```bash
 git clone https://github.com/navya1870/NLP-Semantic-Analyser.git
-cd NLP
+cd NLP-Semantic-Analyser
 python -m pip install -r requirements.txt
 python -m streamlit run nlpmodel.py
 ```
