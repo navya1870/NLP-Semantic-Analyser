@@ -372,6 +372,5 @@ with result_column, st.container(key="readout"):
 st.markdown("""
 <footer class="app-footer">
     <span>EmotionSense AI · Navya</span>
-    <span>Bag of Words · Logistic Regression</span>
 </footer>
 """, unsafe_allow_html=True)
