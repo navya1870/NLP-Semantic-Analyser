@@ -43,4 +43,4 @@ python -m streamlit run nlpmodel.py
 ```
 
 ## Author
-Navya Jain
+Navya
